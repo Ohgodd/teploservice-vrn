@@ -1,0 +1,5 @@
+User-Agent: *
+Disallow:
+
+Host: teploservicevrn.ru
+Sitemap: https://teploservicevrn.ru/sitemap.xml
